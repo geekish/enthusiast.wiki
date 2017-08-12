@@ -1,0 +1,1 @@
+To download the latest (possibly unstable) version, [click here](https://github.com/geekish/enthusiast/archive/develop.zip).
